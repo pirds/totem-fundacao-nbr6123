@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --par-primary: 213 72% 19%;
+    --par-primary-hover: 213 65% 24%;
+    --par-medium: 211 67% 33%;
+    --par-light: 209 80% 95%;
+    --par-bg: 214 43% 97%;
+
+    --status-success: 142 71% 35%;
+    --status-warning: 38 92% 50%;
+    --status-danger: 0 72% 51%;
+    --status-info: 211 67% 33%;
+
+    --background: 214 43% 97%;
+    --foreground: 213 30% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 213 30% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 30% 15%;
+    --primary: 213 72% 19%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 209 80% 95%;
+    --secondary-foreground: 213 72% 19%;
+    --muted: 214 30% 94%;
+    --muted-foreground: 215 16% 45%;
+    --accent: 209 80% 95%;
+    --accent-foreground: 213 72% 19%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 71% 35%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 10%;
+    --border: 214 25% 88%;
+    --input: 214 25% 88%;
+    --ring: 213 72% 19%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground; font-feature-settings: "cv11", "ss01"; }
+  h1, h2, h3, h4 { @apply text-foreground font-semibold tracking-tight; }
+}
